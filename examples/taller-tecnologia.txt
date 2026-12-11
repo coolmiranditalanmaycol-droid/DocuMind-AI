@@ -1,0 +1,10 @@
+INFORME DE PLANIFICACIÓN — TALLER DE TECNOLOGÍA
+Documento ficticio para pruebas de DocuMind AI.
+
+El Centro de Innovación Andina organiza un taller de tecnología del 15 al 18 de diciembre de 2026. La coordinadora del proyecto es Ana Torres y el responsable técnico es Luis Mendoza.
+
+El objetivo es capacitar a 30 estudiantes en programación, inteligencia artificial y seguridad digital. El presupuesto total es de 2400 soles, destinado a materiales, equipos y conectividad. Se realizarán cuatro sesiones de dos horas cada una.
+
+Las actividades incluyen el desarrollo de prototipos, la protección de credenciales, la validación de datos y la presentación de proyectos. Los participantes deben completar un ejercicio práctico y un informe técnico.
+
+El resultado esperado es que los estudiantes comprendan cómo utilizar herramientas digitales de manera segura y responsable. Al finalizar se evaluará el cumplimiento de objetivos, la calidad del código y la documentación del proyecto.
